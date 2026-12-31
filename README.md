@@ -32,7 +32,7 @@
 
 ### Halo, aku Rifki 👋
 
-Aku **Rifkillah Muliya Al-Faris** — anak ketiga, tumbuh di Tangerang, dan sampai hari ini masih percaya bahwa hal-hal kecil bisa terasa seperti sihir.
+Aku **Rifkillah Muliya Al-Faris** — anak kedua, tumbuh di Jakarta Selatan, dan sampai hari ini masih percaya bahwa hal-hal kecil bisa terasa seperti sihir.
 
 Semuanya dimulai di usia **enam tahun**, bukan dari layar atau keyboard, tapi dari **kipas angin dan lampu**. Baling-baling yang berputar sampai mengeluarkan angin sejuk, dan bohlam yang membuat malam jadi terang — dua benda biasa yang membuatku berpikir: *kok bisa?* Dari pertanyaan sesederhana itu, rasa penasaran tumbuh jadi kebiasaan: menggambar rancangan, merakit maket dari kardus dan lidi, memotret, mengedit video, membongkar sistem Android, lalu belajar menulis kode.
 
